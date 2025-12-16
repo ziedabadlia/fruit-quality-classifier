@@ -81,6 +81,17 @@ export default function Home() {
               Upload an image for instant quality analysis using advanced
               machine learning technology
             </p>
+            <div className='mt-6 max-w-2xl mx-auto bg-blue-50 border border-blue-200 rounded-lg p-4'>
+              <p className='text-sm font-semibold text-blue-900 mb-2'>
+                📋 Supported Fruits
+              </p>
+              <p className='text-sm text-blue-800'>
+                This model can recognize:{" "}
+                <span className='font-medium'>
+                  Apple, Banana, Guava, Lemon, Orange, and Pomegranate
+                </span>
+              </p>
+            </div>
           </div>
         )}
 
